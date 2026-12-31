@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.2 (2027-01-01)
+
+- In landscape, split screen and on small phones the last weeks of the month can be scrolled to and tapped
+- Years on lunar birthdays and anniversaries are now counted by the lunar year, and a day in a leap month stays in it
+- Entries with many reminders no longer crowd out the others, and calendar clean-up never touches events you added yourself
+
 ## 2.2.1 (2026-12-31)
 
 - An entry you are editing is no longer overwritten by a change synced from another phone
