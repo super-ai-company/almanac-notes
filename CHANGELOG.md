@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.1 (2026-12-31)
+
+- An entry you are editing is no longer overwritten by a change synced from another phone
+- If your copy in Google Drive cannot be deleted after turning sync off, the app says so and keeps trying
+- Entries on the 31st of every month no longer turn into the 28th
+
 ## 2.2.0 (2026-12-31)
 
 - New: an Android version that shows no ads, to download from this website
