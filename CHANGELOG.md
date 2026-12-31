@@ -2,11 +2,9 @@
 
 ## 2.2.0 (2026-12-31)
 
-- Optional sync between your iPhones through your own iCloud (turn it on in Settings)
+- New: an Android version that shows no ads, to download from this website
 - Day officer, day spirit, nayin and lunar mansion now in every language
 - Lunar dates and solar terms checked against the Hong Kong Observatory
-- Monthly entries no longer crowd out other reminders, plus fixes
-- New: an Android version without ads, to download from this website
 
 ## 2.1.0 (2026-12-31)
 
